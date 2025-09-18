@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>GSAP Scroll Site — Enhanced</title>
+<link rel="icon" type="image/png" href="icons8-wireless-mouse-68.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="logo">Velocity Works</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#work">Work</a>
+<a href="#features">Features</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+
+<main>
+<section class="panel hero-section" id="home">
+<div class="hero">
+<div class="left">
+<div class="eyebrow">Where Accuracy Meets Power.</div>
+<h1>Unleash Precision. Unleash  <span style="color:var(--accent)">Speed.</span></h1>
+<p class="lead">Wireless freedom and esports-grade performance with the Razer DeathAdder V2 Pro.</p>
+</div>
+
+
+<div class="mockup">
+<div class="phone" id="mockup">
+<div class="screen-img" style="background-image:url('https://i.pinimg.com/1200x/ab/97/f0/ab97f084e98a401e43cc15ae3d64df42.jpg')"></div>
+</div>
+</div>
+</div>
+<div class="floating-shapes">
+<div class="shape"></div>
+<div class="shape"></div>
+<div class="shape"></div>
+</div>
+</section>
+
+
+<section class="panel work-section" id="work">
+<h2>Featured work</h2>
+<div class="gallery" id="gallery">
+<div class="card"><div class="img" style="background-image:url('https://i.pinimg.com/1200x/8b/c8/7b/8bc87b082216231d3717b12a10026c85.jpg')"></div><div class="label"></div></div>
+<div class="card"><div class="img" style="background-image:url('https://i.pinimg.com/1200x/10/e9/91/10e991de1eb9393091224520b0b19b18.jpg')"></div><div class="label"></div></div>
+<div class="card"><div class="img" style="background-image:url('https://i.pinimg.com/1200x/f0/ee/1f/f0ee1f7e225d5949cc41045c9585f0ec.jpg')"></div><div class="label"></div></div>
+<div class="card"><div class="img" style="background-image:url('https://i.pinimg.com/1200x/29/4e/6a/294e6afd7b96089a8168005fd81b17a2.jpg')"></div><div class="label"></div></div>
+<div class="card"><div class="img" style="background-image:url('https://i.pinimg.com/736x/78/35/0c/78350cbf5304f3bf84dfa50d4d3c38d0.jpg')"></div><div class="label"></div></div>
+<div class="card"><div class="img" style="background-image:url('https://i.pinimg.com/1200x/6c/75/73/6c7573ed7d90450cf744bf647b406015.jpg')"></div><div class="label"></div></div>
+</div>
+</section>
+
+
+<section class="panel features-section" id="features">
+<h2>Features</h2>
+<p class="lead">The Razer DeathAdder V2 Pro isn't just a mouse; it's a weapon in your arsenal. Designed for the competitive gamer, it's packed with cutting-edge technology to give you the advantage you need to win.
+
+Razer™ HyperSpeed Wireless: Experience a connection so fast, you'll forget you're not wired. With our industry-leading wireless technology, you get a low-latency connection that's more stable than a traditional wired setup.
+
+Razer™ Focus+ Optical Sensor: Achieve pinpoint accuracy with our 20,000 DPI sensor. Every flick and every shot lands exactly where you intend it to, thanks to intelligent functions like Smart Tracking and Motion Sync.
+
+Razer™ Optical Mouse Switches: Say goodbye to misclicks. Our switches use a light-based actuation, providing an instantaneous response time of 0.2 milliseconds. Durability is a priority, with a lifespan of up to 70 million clicks.</p>
+</section>
+
+
+<footer>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
+<div>&copy; <span id="year"></span> Velocity Works</div>
+<div style="color:var(--muted)"> <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg" alt=""> <strong>instagram</strong>.</div>
+<div style="color:var(--muted)"> <img src="https://imgs.search.brave.com/a6v1ycjxg5absiqKRt8OcyC-xWcthPeYlDqxN0XMJM4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/ZnJlZXBuZ2xvZ29z/LmNvbS91cGxvYWRz/L2xvZ28tZmFjZWJv/b2stcG5nL2xvZ28t/ZmFjZWJvb2stZmFj/ZWJvb2stcG5nLWxv/Z28tcGljLWljb25z/LWFuZC1wbmctYmFj/a2dyb3VuZHMtMTku/cG5n" alt=""> <strong>facebook</strong>.</div>
+<div style="color:var(--muted)"> <img src="https://imgs.search.brave.com/h2ntcoBGzEcKbwfAhJUbDZ6bRGblo-b4PFAYq9rnQDI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzFjL2M5/LzkxLzFjYzk5MWFl/N2ExYzg0OTljOWQy/YWY4ODg3OGFiYTMy/LmpwZw" alt=""> <strong>twitter</strong>.</div>
+</div>
+</footer>
+
+
+<script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+<script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
